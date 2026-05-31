@@ -1,0 +1,287 @@
+<!doctype html>
+<!-- BOZZA: far validare legalmente prima della pubblicazione -->
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Un Parco per Me</title>
+  <meta name="description" content="Privacy Policy dell'app Un Parco per Me — italiano e inglese." />
+  <style>
+    :root {
+      --cream-50: #F5EDDD;
+      --cream-100: #EFE3CB;
+      --surface: #FFFFFF;
+      --forest-900: #2F4A2A;
+      --forest-700: #4D6B3E;
+      --forest-500: #6B8E4E;
+      --ochre-600: #C97B2D;
+      --ochre-700: #A8631F;
+      --ink-900: #3E2A1F;
+      --ink-600: #5C4A3F;
+      --border: #E8D9B8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink-900);
+      background: linear-gradient(180deg, var(--cream-50), var(--cream-100));
+      min-height: 100vh;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .home-link {
+      color: var(--ochre-700);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .home-link:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-600);
+      font-size: 16px;
+      font-weight: 600;
+      padding: 10px 18px;
+      min-height: 44px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--forest-700);
+      color: #FFFFFF;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(62, 42, 31, 0.08);
+    }
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      margin: 0 0 6px;
+      color: var(--forest-900);
+    }
+    h2 {
+      font-size: 21px;
+      margin: 32px 0 8px;
+      color: var(--forest-900);
+    }
+    .meta {
+      font-size: 15px;
+      color: var(--ink-600);
+      margin: 0 0 8px;
+    }
+    p, li { font-size: 17px; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--ochre-700); }
+    .draft-note {
+      margin-top: 36px;
+      padding: 16px 18px;
+      background: var(--cream-50);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      font-size: 15px;
+      color: var(--ink-600);
+    }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid var(--ochre-600); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <a class="home-link" href="index.html">&larr; Un Parco per Me</a>
+      <div class="lang-switch" role="group" aria-label="Lingua / Language">
+        <button id="btn-it" type="button" aria-pressed="true" onclick="setLang('it')">Italiano</button>
+        <button id="btn-en" type="button" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- ===================== ITALIANO ===================== -->
+    <article id="content-it" lang="it">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Ultimo aggiornamento: 31 maggio 2026</p>
+
+      <h2>Chi siamo</h2>
+      <p>
+        Un Parco per Me è un'app gratuita che mappa luoghi accessibili in Italia per famiglie
+        con bambini con disabilità. È un progetto indipendente non profit. Il titolare del
+        trattamento è il responsabile del progetto, contattabile all'indirizzo
+        <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>.
+      </p>
+
+      <h2>Quali dati raccogliamo</h2>
+      <ul>
+        <li><strong>Email e password</strong> per la creazione dell'account, gestiti tramite Supabase Auth.</li>
+        <li><strong>Nome visualizzato</strong> e, opzionalmente, un avatar.</li>
+        <li><strong>Posizione del dispositivo</strong>, solo se autorizzata, per mostrarti i luoghi vicini. Le coordinate del tuo dispositivo non vengono salvate sul server.</li>
+        <li><strong>Contenuti generati da te</strong>: luoghi, descrizioni, recensioni, voti di moderazione, segnalazioni e foto.</li>
+        <li><strong>Token di notifica push</strong>, solo se attivi le notifiche.</li>
+        <li><strong>Dati di utilizzo anonimi</strong> tramite PostHog (analytics, server in Unione Europea), per capire come viene usata l'app. L'attivazione dipende dalla configurazione dell'app.</li>
+        <li><strong>Segnalazioni di errori (crash)</strong> tramite Sentry, per individuare e correggere bug. I report possono includere l'identificativo e l'email dell'account per associare l'errore alla sessione.</li>
+      </ul>
+
+      <h2>Come usiamo i dati</h2>
+      <p>Usiamo i dati esclusivamente per il funzionamento e il miglioramento dell'app:</p>
+      <ul>
+        <li>mostrarti la mappa e i luoghi vicini;</li>
+        <li>permetterti di contribuire e moderare i contenuti della community;</li>
+        <li>inviarti notifiche sugli esiti dei tuoi contributi;</li>
+        <li>analizzare in forma aggregata l'utilizzo e individuare i malfunzionamenti.</li>
+      </ul>
+      <p>Non vendiamo i tuoi dati a terze parti e non facciamo profilazione pubblicitaria.</p>
+
+      <h2>Dove sono i dati</h2>
+      <p>
+        I dati dell'account e i contenuti sono ospitati su Supabase, con server in Unione Europea.
+        Analytics (PostHog) e crash reporting (Sentry) sono fornitori esterni che trattano i dati
+        per nostro conto. Le foto caricate sono pubbliche in lettura: chi conosce l'URL può vederle,
+        anche senza account.
+      </p>
+
+      <h2>I tuoi diritti (GDPR)</h2>
+      <p>In quanto interessato, hai diritto di:</p>
+      <ul>
+        <li>accedere ai tuoi dati e ai tuoi contributi (visibili nella sezione Profilo);</li>
+        <li>rettificare nome e avatar in qualunque momento;</li>
+        <li>chiedere la limitazione o l'opposizione al trattamento;</li>
+        <li>richiedere la portabilità dei dati;</li>
+        <li><strong>cancellare il tuo account e tutti i dati associati</strong> direttamente dall'app, tramite il pulsante "Cancella account" in Modifica profilo. La cancellazione è irreversibile.</li>
+      </ul>
+      <p>Puoi inoltre proporre reclamo all'autorità di controllo competente (in Italia, il Garante per la protezione dei dati personali).</p>
+
+      <h2>Conservazione dei dati</h2>
+      <p>
+        Conserviamo i dati dell'account finché l'account è attivo. Quando cancelli l'account,
+        i dati personali associati vengono eliminati. I contributi pubblici (luoghi, recensioni)
+        possono restare visibili in forma anonimizzata come bene comune della community.
+      </p>
+
+      <h2>Contatti</h2>
+      <p>
+        Per qualsiasi richiesta relativa ai tuoi dati o per esercitare i tuoi diritti, scrivi a
+        <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>.
+      </p>
+
+      <div class="draft-note">
+        Nota: questo testo è una bozza in fase di validazione legale e potrebbe essere aggiornato prima della pubblicazione definitiva.
+      </div>
+    </article>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <article id="content-en" lang="en" hidden>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: May 31, 2026</p>
+
+      <h2>Who we are</h2>
+      <p>
+        Un Parco per Me is a free app that maps accessible places in Italy for families with
+        children with disabilities. It is an independent non-profit project. The data controller
+        is the project owner, who can be reached at
+        <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>.
+      </p>
+
+      <h2>What data we collect</h2>
+      <ul>
+        <li><strong>Email and password</strong> for account creation, handled through Supabase Auth.</li>
+        <li><strong>Display name</strong> and, optionally, an avatar.</li>
+        <li><strong>Device location</strong>, only if you allow it, to show you nearby places. Your device coordinates are not stored on the server.</li>
+        <li><strong>User-generated content</strong>: places, descriptions, reviews, moderation votes, reports and photos.</li>
+        <li><strong>Push notification token</strong>, only if you enable notifications.</li>
+        <li><strong>Anonymous usage data</strong> via PostHog (analytics, servers in the European Union), to understand how the app is used. Whether it is active depends on the app configuration.</li>
+        <li><strong>Crash reports</strong> via Sentry, to detect and fix bugs. Reports may include the account identifier and email to link the error to the session.</li>
+      </ul>
+
+      <h2>How we use the data</h2>
+      <p>We use the data solely to operate and improve the app:</p>
+      <ul>
+        <li>to show you the map and nearby places;</li>
+        <li>to let you contribute to and moderate community content;</li>
+        <li>to send you notifications about the outcome of your contributions;</li>
+        <li>to analyse usage in aggregate form and detect malfunctions.</li>
+      </ul>
+      <p>We do not sell your data to third parties and we do not carry out advertising profiling.</p>
+
+      <h2>Where the data is stored</h2>
+      <p>
+        Account data and content are hosted on Supabase, with servers in the European Union.
+        Analytics (PostHog) and crash reporting (Sentry) are external providers that process data
+        on our behalf. Uploaded photos are publicly readable: anyone who knows the URL can view them,
+        even without an account.
+      </p>
+
+      <h2>Your rights (GDPR)</h2>
+      <p>As a data subject, you have the right to:</p>
+      <ul>
+        <li>access your data and your contributions (visible in the Profile section);</li>
+        <li>rectify your name and avatar at any time;</li>
+        <li>request restriction of, or object to, processing;</li>
+        <li>request data portability;</li>
+        <li><strong>delete your account and all associated data</strong> directly from the app, using the "Delete account" button in Edit Profile. Deletion is irreversible.</li>
+      </ul>
+      <p>You may also lodge a complaint with the competent supervisory authority (in Italy, the Garante per la protezione dei dati personali).</p>
+
+      <h2>Data retention</h2>
+      <p>
+        We keep account data for as long as the account is active. When you delete your account,
+        the associated personal data is removed. Public contributions (places, reviews) may remain
+        visible in anonymised form as a community common good.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For any request regarding your data or to exercise your rights, write to
+        <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>.
+      </p>
+
+      <div class="draft-note">
+        Note: this text is a draft pending legal validation and may be updated before final publication.
+      </div>
+    </article>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isIt = lang === 'it';
+      document.getElementById('content-it').hidden = !isIt;
+      document.getElementById('content-en').hidden = isIt;
+      document.getElementById('btn-it').setAttribute('aria-pressed', String(isIt));
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(!isIt));
+      document.documentElement.lang = lang;
+      try { history.replaceState(null, '', '#' + lang); } catch (e) {}
+    }
+    // Rispetta l'ancora (#en) o la lingua del browser al primo caricamento.
+    (function () {
+      var hash = (location.hash || '').replace('#', '');
+      if (hash === 'en' || hash === 'it') { setLang(hash); return; }
+      if ((navigator.language || '').toLowerCase().indexOf('it') !== 0) { setLang('en'); }
+    })();
+  </script>
+</body>
+</html>

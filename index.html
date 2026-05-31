@@ -1,0 +1,143 @@
+<!doctype html>
+<!-- BOZZA: far validare legalmente prima della pubblicazione -->
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Un Parco per Me</title>
+  <meta name="description" content="Un Parco per Me — l'app gratuita che mappa luoghi accessibili in Italia per famiglie con bambini con disabilità." />
+  <style>
+    :root {
+      --cream-50: #F5EDDD;
+      --cream-100: #EFE3CB;
+      --surface: #FFFFFF;
+      --forest-900: #2F4A2A;
+      --forest-700: #4D6B3E;
+      --forest-500: #6B8E4E;
+      --ochre-600: #C97B2D;
+      --ochre-700: #A8631F;
+      --ink-900: #3E2A1F;
+      --ink-600: #5C4A3F;
+      --border: #E8D9B8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--ink-900);
+      background: linear-gradient(180deg, var(--cream-50), var(--cream-100));
+      min-height: 100vh;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(62, 42, 31, 0.08);
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.2;
+      margin: 0 0 8px;
+      color: var(--forest-900);
+    }
+    .tagline {
+      font-size: 18px;
+      color: var(--ink-600);
+      margin: 0 0 28px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      min-height: 44px;
+      line-height: 1.4;
+    }
+    a.btn-primary {
+      background: var(--forest-700);
+      color: #FFFFFF;
+    }
+    a.btn-primary:hover { background: var(--forest-900); }
+    a.btn-secondary {
+      background: var(--cream-50);
+      color: var(--forest-900);
+      border: 1px solid var(--border);
+    }
+    a.btn-secondary:hover { background: var(--cream-100); }
+    .links { margin-top: 8px; }
+    .links h2 {
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-600);
+      margin: 24px 0 12px;
+    }
+    .links ul { list-style: none; padding: 0; margin: 0; }
+    .links li { margin: 10px 0; }
+    .links a {
+      color: var(--ochre-700);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+    .links a:hover { border-bottom-color: var(--ochre-600); }
+    .contact { margin-top: 28px; font-size: 16px; color: var(--ink-600); }
+    .contact a { color: var(--ochre-700); }
+    footer {
+      max-width: 720px;
+      margin: 24px auto 0;
+      padding: 0 20px;
+      font-size: 14px;
+      color: var(--ink-600);
+      text-align: center;
+    }
+    :focus-visible { outline: 3px solid var(--ochre-600); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Un Parco per Me</h1>
+      <p class="tagline">L'app gratuita che mappa luoghi accessibili in Italia per famiglie con bambini con disabilità.</p>
+
+      <nav class="actions" aria-label="Azioni principali">
+        <a class="btn btn-primary" href="unparcoperme://">Apri l'app</a>
+        <a class="btn btn-secondary" href="mailto:franks90k@gmail.com">Contattaci</a>
+      </nav>
+
+      <section class="links" aria-label="Documenti legali">
+        <h2>Documenti</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy (IT / EN)</a></li>
+          <li><a href="terms.html">Termini di Servizio / Terms of Service (IT / EN)</a></li>
+        </ul>
+      </section>
+
+      <p class="contact">
+        Contatto del titolare: <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Un Parco per Me — progetto indipendente non profit. Questa pagina contiene una bozza dei documenti legali in fase di validazione.</p>
+  </footer>
+</body>
+</html>

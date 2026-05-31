@@ -1,0 +1,276 @@
+<!doctype html>
+<!-- BOZZA: far validare legalmente prima della pubblicazione -->
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Termini di Servizio — Un Parco per Me</title>
+  <meta name="description" content="Termini di Servizio dell'app Un Parco per Me — italiano e inglese." />
+  <style>
+    :root {
+      --cream-50: #F5EDDD;
+      --cream-100: #EFE3CB;
+      --surface: #FFFFFF;
+      --forest-900: #2F4A2A;
+      --forest-700: #4D6B3E;
+      --forest-500: #6B8E4E;
+      --ochre-600: #C97B2D;
+      --ochre-700: #A8631F;
+      --ink-900: #3E2A1F;
+      --ink-600: #5C4A3F;
+      --border: #E8D9B8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink-900);
+      background: linear-gradient(180deg, var(--cream-50), var(--cream-100));
+      min-height: 100vh;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .home-link {
+      color: var(--ochre-700);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .home-link:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-600);
+      font-size: 16px;
+      font-weight: 600;
+      padding: 10px 18px;
+      min-height: 44px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--forest-700);
+      color: #FFFFFF;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(62, 42, 31, 0.08);
+    }
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      margin: 0 0 6px;
+      color: var(--forest-900);
+    }
+    h2 {
+      font-size: 21px;
+      margin: 32px 0 8px;
+      color: var(--forest-900);
+    }
+    .meta {
+      font-size: 15px;
+      color: var(--ink-600);
+      margin: 0 0 8px;
+    }
+    p, li { font-size: 17px; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--ochre-700); }
+    .draft-note {
+      margin-top: 36px;
+      padding: 16px 18px;
+      background: var(--cream-50);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      font-size: 15px;
+      color: var(--ink-600);
+    }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid var(--ochre-600); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <a class="home-link" href="index.html">&larr; Un Parco per Me</a>
+      <div class="lang-switch" role="group" aria-label="Lingua / Language">
+        <button id="btn-it" type="button" aria-pressed="true" onclick="setLang('it')">Italiano</button>
+        <button id="btn-en" type="button" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- ===================== ITALIANO ===================== -->
+    <article id="content-it" lang="it">
+      <h1>Termini di Servizio</h1>
+      <p class="meta">Ultimo aggiornamento: 31 maggio 2026</p>
+
+      <h2>Cos'è Un Parco per Me</h2>
+      <p>
+        Un Parco per Me è un'app gratuita per mappare luoghi accessibili in Italia, dedicata alle
+        famiglie con bambini con disabilità. Il servizio è fornito "così com'è" (as is), senza
+        garanzie sull'accuratezza dei dati: i contributi provengono dalla community e sono soggetti
+        a errori, opinioni soggettive e cambiamenti nel tempo. Verifica sempre l'accessibilità di un
+        luogo prima di organizzare una visita.
+      </p>
+
+      <h2>Cosa puoi fare</h2>
+      <p>
+        Puoi consultare la mappa, aggiungere luoghi che conosci personalmente, lasciare recensioni
+        oneste, votare i contributi altrui e segnalare problemi.
+      </p>
+
+      <h2>Cosa NON puoi fare</h2>
+      <ul>
+        <li>Caricare contenuti (foto, descrizioni, nomi) non tuoi o offensivi.</li>
+        <li>Inserire dati falsi o pubblicitari.</li>
+        <li>Usare l'app per molestare altri utenti.</li>
+        <li>Tentare di accedere a dati o funzioni non autorizzate.</li>
+      </ul>
+      <p>L'account può essere sospeso o bannato dai moderatori in caso di violazioni.</p>
+
+      <h2>Contributi e licenza</h2>
+      <p>
+        I contributi che inserisci (luoghi, descrizioni, recensioni, foto) restano tuoi, ma accetti
+        che vengano pubblicati nell'app e siano visibili a chiunque la usi. I dati aggregati (la
+        mappa) sono considerati un bene comune della community.
+      </p>
+
+      <h2>Account e cancellazione</h2>
+      <p>
+        Per contribuire devi creare un account. Puoi cancellare il tuo account e i dati associati in
+        qualsiasi momento tramite il pulsante "Cancella account" in Modifica profilo. La cancellazione
+        è irreversibile.
+      </p>
+
+      <h2>Limiti di responsabilità</h2>
+      <p>
+        L'app non è un servizio di emergenza, non garantisce l'esattezza delle informazioni e non si
+        assume responsabilità per decisioni prese sulla base dei dati mostrati.
+      </p>
+
+      <h2>Modifiche</h2>
+      <p>
+        Possiamo aggiornare questi termini in futuro. Se il cambiamento è sostanziale ti avviseremo
+        all'interno dell'app.
+      </p>
+
+      <h2>Contatti</h2>
+      <p>
+        Per domande sui presenti termini scrivi a
+        <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>.
+      </p>
+
+      <div class="draft-note">
+        Nota: questo testo è una bozza in fase di validazione legale e potrebbe essere aggiornato prima della pubblicazione definitiva.
+      </div>
+    </article>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <article id="content-en" lang="en" hidden>
+      <h1>Terms of Service</h1>
+      <p class="meta">Last updated: May 31, 2026</p>
+
+      <h2>What Un Parco per Me is</h2>
+      <p>
+        Un Parco per Me is a free app for mapping accessible places in Italy, dedicated to families
+        with children with disabilities. The service is provided "as is", without warranties as to
+        the accuracy of the data: contributions come from the community and are subject to errors,
+        subjective opinions and changes over time. Always verify a place's accessibility before
+        planning a visit.
+      </p>
+
+      <h2>What you may do</h2>
+      <p>
+        You may browse the map, add places you personally know, leave honest reviews, vote on other
+        people's contributions and report problems.
+      </p>
+
+      <h2>What you may NOT do</h2>
+      <ul>
+        <li>Upload content (photos, descriptions, names) that is not yours or that is offensive.</li>
+        <li>Enter false or promotional data.</li>
+        <li>Use the app to harass other users.</li>
+        <li>Attempt to access data or features you are not authorised to use.</li>
+      </ul>
+      <p>Your account may be suspended or banned by moderators in case of violations.</p>
+
+      <h2>Contributions and licence</h2>
+      <p>
+        The contributions you add (places, descriptions, reviews, photos) remain yours, but you agree
+        that they may be published in the app and visible to anyone who uses it. The aggregated data
+        (the map) is considered a community common good.
+      </p>
+
+      <h2>Account and deletion</h2>
+      <p>
+        To contribute you must create an account. You can delete your account and the associated data
+        at any time using the "Delete account" button in Edit Profile. Deletion is irreversible.
+      </p>
+
+      <h2>Limitation of liability</h2>
+      <p>
+        The app is not an emergency service, does not guarantee the accuracy of the information and
+        accepts no responsibility for decisions made on the basis of the data shown.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        We may update these terms in the future. If a change is substantial we will notify you within
+        the app.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For questions about these terms, write to
+        <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a>.
+      </p>
+
+      <div class="draft-note">
+        Note: this text is a draft pending legal validation and may be updated before final publication.
+      </div>
+    </article>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isIt = lang === 'it';
+      document.getElementById('content-it').hidden = !isIt;
+      document.getElementById('content-en').hidden = isIt;
+      document.getElementById('btn-it').setAttribute('aria-pressed', String(isIt));
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(!isIt));
+      document.documentElement.lang = lang;
+      try { history.replaceState(null, '', '#' + lang); } catch (e) {}
+    }
+    // Rispetta l'ancora (#en) o la lingua del browser al primo caricamento.
+    (function () {
+      var hash = (location.hash || '').replace('#', '');
+      if (hash === 'en' || hash === 'it') { setLang(hash); return; }
+      if ((navigator.language || '').toLowerCase().indexOf('it') !== 0) { setLang('en'); }
+    })();
+  </script>
+</body>
+</html>
